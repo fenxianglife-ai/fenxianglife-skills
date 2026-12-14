@@ -45,6 +45,7 @@ Free. We recommend applying for an API key on the [Fenxiang AI Open Platform](ht
 | Price history only | `history_price` | All-time low and its date, how far the current price is above it, 30-day low and average (formal keys on the open platform also get every price change and the trend chart) |
 | Comparison table only | `compare_price` | Prices of the same item across channels |
 | Cheapest way to buy only | `saving_plan` | Switching stores, membership, bundling, with steps |
+| Takeout red packets before ordering food delivery | `waimai_coupon` | Red-packet entry links for Meituan Waimai, JD Waimai and Taobao Shangou (Taobao code included) |
 
 All tools are read-only: they never place orders or change any account data.
 
@@ -204,7 +205,7 @@ iPhone 17 Pro 256G 哪里买最便宜
 | Coupon price (券后价) | Price after store coupons only; price history is recorded in coupon price |
 | Plan price (方案价) | Needs a condition such as membership or bundling; always stated with the condition |
 | Subsidy / new-user price | Needs eligibility; stated separately and never included in the final price |
-| Lowest across stores | Cheapest channel for the same item and spec; third-party stores and suspiciously low prices are flagged |
+| Lowest found this time | The lowest final price among the same-item channels found in this query; third-party stores and suspiciously low prices are flagged as a risk |
 
 ## Layout
 
@@ -263,7 +264,7 @@ fenxianglife-skills/
 
 ## Version
 
-Current version 1.0.9, the same as the Fenxiang MCP server.
+Current version 1.1.1, the same as the Fenxiang MCP server.
 
 ## Links
 
