@@ -1,12 +1,12 @@
-<p align="center"><img src="resource/icon.png" width="96" alt="粉象网购省钱管家"></p>
+<p align="center"><img src="resource/icon.png" width="96" alt="粉象购物省钱管家"></p>
 
-# 粉象网购省钱管家 Skill
+# 粉象购物省钱管家 Skill
 
 中文 | [English](README_en.md)
 
 ## 产品介绍
 
-**粉象网购省钱管家**是一个给 AI 助手用的网购省钱技能（Agent Skill），与粉象 App 里的 AI 省钱管家是同一套判断。装上之后，Claude Code、Cursor 等支持 Skills 的 AI 工具可以：
+**粉象购物省钱管家**是一个给 AI 助手用的网购省钱技能（Agent Skill），与粉象 App 里的 AI 省钱管家是同一套判断。装上之后，Claude Code、Cursor 等支持 Skills 的 AI 工具可以：
 
 * **发链接判断值不值得买**：一次给出结论、到手价、同款比价、历史价和省钱方案
 * **说型号比价**：同款同规格各店到手价，相近款会说清差在哪
@@ -274,7 +274,7 @@ fenxianglife-skills/
 
 ## 版本
 
-当前版本 1.1.1，与粉象 MCP 服务端版本一致。
+当前版本 1.1.6，与粉象 MCP 服务端版本一致。
 
 ## 相关链接
 

@@ -6,7 +6,7 @@
 
 ## Overview
 
-**Fenxiang Saving Assistant** (粉象网购省钱管家) is an Agent Skill that helps AI assistants save money on online shopping. It uses the same judgement as the AI saving assistant in the Fenxiang app. Once installed, Claude Code, Cursor and other tools that support Skills can:
+**Fenxiang Saving Assistant** (粉象购物省钱管家) is an Agent Skill that helps AI assistants save money on online shopping. It uses the same judgement as the AI saving assistant in the Fenxiang app. Once installed, Claude Code, Cursor and other tools that support Skills can:
 
 * **Tell whether a product link is worth buying now**: verdict, final price, same-item price comparison, price history and saving plan in one answer
 * **Find the lowest price for a model**: compares the same item and spec across stores, and says exactly how a similar item differs
@@ -264,7 +264,7 @@ fenxianglife-skills/
 
 ## Version
 
-Current version 1.1.1, the same as the Fenxiang MCP server.
+Current version 1.1.6, the same as the Fenxiang MCP server.
 
 ## Links
 
